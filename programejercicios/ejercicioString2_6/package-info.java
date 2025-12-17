@@ -1,0 +1,1 @@
+package ejercicioString2_6;
